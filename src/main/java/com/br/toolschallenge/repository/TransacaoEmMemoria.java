@@ -1,6 +1,7 @@
 package com.br.toolschallenge.repository;
 
 import com.br.toolschallenge.domain.Transacao;
+import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,6 +9,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 
+@Repository
 public class TransacaoEmMemoria implements TransacaoRepository {
 
     private final Map<String, Transacao> bancoEmMemoria = new ConcurrentHashMap<>();
